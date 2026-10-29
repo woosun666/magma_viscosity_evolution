@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- generated outputs / private data ---
+*__viscosity.csv
+*__viscosity.png
+oktedi_melts_lld*.csv
+compositions.csv

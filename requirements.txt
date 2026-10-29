@@ -1,0 +1,3 @@
+# magma_viscosity_evolution.py / magma_viscosity.py are pure stdlib.
+numpy>=2.0        # giordano2008.py, validate_grd08.py
+matplotlib>=3.7   # optional: viscosity plot
